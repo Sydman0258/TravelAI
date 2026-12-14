@@ -146,13 +146,3 @@ Open → [http://localhost:3000](http://localhost:3000)
 - A/B testing different prompts
 
 ---
-
-## Why this project is strong for the Travel Help internship
-
-- Directly related to the travel domain
-- Shows you can ship a complete AI feature end-to-end
-- Demonstrates clean TypeScript + Node.js architecture
-- Ready to discuss trade-offs, prompt design, and production concerns
-
----
-
